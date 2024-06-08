@@ -6,13 +6,13 @@ We use **ipinfo.io** to get users IP address and country as it provides **50,000
 
 ## Find the IP Lookup option
 To find the option:
-1. Open your Ninja Form;
+1. Open your **Ninja Form**;
 
 <img width="300" alt="image" src="https://github.com/JDI-company/Smart-Phone-for-Ninja-Forms/assets/64497493/71e58e28-4b4b-4051-a9c3-328ca88defe2">
 
-2. Click on the Smart Phone field;
+2. Click on the **Smart Phone field**;
 3. Open field settings;
-4. Extend Restrictions settings;
+4. Extend **Restrictions** settings;
 
 <img width="300" alt="image" src="https://github.com/JDI-company/Smart-Phone-for-Ninja-Forms/assets/64497493/203b468b-77ad-4ad5-984d-41abfd38dad0">
 
@@ -28,8 +28,8 @@ To find the option:
 2. Sign up with a method you prefer (by google, github or manually);
 3. At the left sidebar click on the "Token";
 
-It's a page where you can find your unique "Token".<br>
-To copy this token you can click on "Copy to Clipboard" and paste token in the settings field.
+It's a page where you can find your unique "**Token**".<br>
+To copy this token you can click on "**Copy to Clipboard**" and paste token in the settings field.
 
 <img width="300" alt="image" src="https://github.com/JDI-company/Smart-Phone-for-Ninja-Forms/assets/64497493/f8a8f064-9e63-4472-90a9-5efcf49c2fcb">
 
@@ -37,11 +37,11 @@ To copy this token you can click on "Copy to Clipboard" and paste token in the s
 ### IMPORTANT: Restrict domain access to the token
 You can use this feature to only allow requests made from certain domain names. Requests not originating from these domain names will be blocked. Note that any subdomain in the whitelisted domain will also be able to make requests.
 
-We INSIST ON USING THIS RESTRICTION because we use JavaScript to make requests to ipinfo.io, so token **CAN GET EVERYONE**
+We **INSIST ON USING THIS RESTRICTION** because we use **JavaScript** to make requests to **ipinfo.io**, so token **CAN GET EVERYONE**
 
-1. At the left sidebar click on the "Token";
-2. Scroll down to the "Token Security";
-3. Write your domain to the "Whitelist Referring Domains" list;
-4. Click "Save";
+1. At the left sidebar click on the "**Token**";
+2. Scroll down to the "**Token Security**";
+3. Write your domain to the "**Whitelist Referring Domains**" list;
+4. Click "**Save**";
 
 <img width="300" alt="image" src="https://github.com/JDI-company/Smart-Phone-for-Ninja-Forms/assets/64497493/f13dc1b3-c5df-433f-afc9-b9abc276c8ce">
